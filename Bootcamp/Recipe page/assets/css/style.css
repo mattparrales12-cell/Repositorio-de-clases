@@ -1,0 +1,91 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+@font-face {
+    font-family: "mifuente";
+    src: url('../font/');
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f3e5d8;
+    font-family: "mifuente";
+}
+
+.container{
+    max-width: 80%;
+    background-color: #fff;
+    padding: 2rem;
+    margin: 3rem auto;
+    border-radius: 20px;
+}
+
+figure img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.paragragh{
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.Preperation-Time{
+    margin: 2rem 0;
+    background-color: #f3e5d0;
+    padding: 1.5rem 2rem;
+    line-height: 1.8;
+}
+
+.Preperation-Time h3{
+    color: #752c49;
+}
+
+.subtitles{
+    font-size: 1.7rem;
+    color: #844631;
+    padding-bottom: 1rem;
+}
+
+.container-ingredients,.container-instructions,.container-nutrition{
+    margin-top: 1rem;
+    padding: 1rem;
+}
+
+.container-ingredients ul, .container-instructions ol{
+    line-height: 1.8;
+}
+
+.container-instructions ol li::marker{
+    color: #844631;
+    font-weight: bold;
+    margin-right: 2rem;
+}
+
+.td{
+    padding-left: 300px;
+}
+
+td{
+    font-size: 18px;
+    border-bottom: 1px solid;
+    &:last-child{
+        color: #752c49;
+        font-weight: bold;
+    }
+}
+
+table{
+    width: 100%;
+}
+
+@media(max-width:576px){
+
+}

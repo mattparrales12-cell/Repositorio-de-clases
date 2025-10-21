@@ -1,0 +1,86 @@
+.pt{
+    background-color: rgb(213, 137, 206);
+    flex-wrap: wrap
+}
+
+.ul {
+    margin-top: 20px; 
+    margin-left: 50px; 
+    padding-left: 0; 
+}
+
+.h3{
+    padding-top: 4em;
+}
+
+.h4{
+    padding-top: 5em;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}   
+
+.box{
+    width: 600px;
+    height: 250px;
+    border-radius: 20px;
+    background-color: rgb(227, 120, 216);
+}
+
+.box2{
+    width: 700px;
+    height: 200px;
+    border-radius: 0;
+}
+
+.box3{
+    width: 700px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.box4{
+    width: 700px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.td{
+    padding-left: 200px;
+}
+
+td{
+    border-bottom: 1px solid;
+}
+
+
+
+li {
+    margin: 10px 0;
+}
+
+.wrapper{
+    display: grid;
+    place-items: center;
+    padding-block: 8rem;
+} 
+
+hr{
+    margin-top: 50px;
+}
+
+.size{
+    font-size: 30px
+}
+
+.backround{
+    background-color: bisque;
+}
+
+main{
+    background-color: rgb(255, 255, 255);
+    width: fit-content;
+    height: fit-content;
+}
